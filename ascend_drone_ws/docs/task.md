@@ -1,0 +1,21 @@
+# ASCEND UAV Exploration System Tasks
+
+- [x] **Planning and Architecture**
+  - [x] Generate system architecture diagram
+  - [x] Generate ROS2 topic graph
+  - [x] Create implementation plan
+- [x] **Workspace Initialization**
+  - [x] Generate ROS2 workspace structure (`ascend_drone_ws/src`)
+  - [x] Create ROS2 packages (`sensing_pkg`, `vio_navigation_pkg`, `optical_flow_pkg`, `pose_fusion_pkg`, `mapping_pkg`, `obstacle_avoidance_pkg`, `feature_detection_pkg`, `mission_manager_pkg`, `flight_interface_pkg`, `docking_pkg`, `failsafe_pkg`, `logging_pkg`, `base_station_pkg`)
+- [x] **Core Navigation System (C++)**
+  - [x] Implement EKF pose fusion node (`pose_fusion_node`)
+  - [x] Set up VIO and optical flow interfaces
+- [x] **Perception System (Python)**
+  - [x] Implement feature detection pipeline (`feature_detection_node`)
+- [x] **Mission Management (Python)**
+  - [x] Implement state machine (`mission_manager_node`)
+- [x] **Base Station Server (Python)**
+  - [x] Implement data receiver, validation, and mission reset nodes
+- [x] **Documentation and Deployment**
+  - [x] Create Jetson Orin Nano Installation Guide
+  - [x] Set up basic Gazebo simulation environment files and launch files

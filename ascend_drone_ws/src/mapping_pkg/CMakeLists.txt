@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.8)
+project(mapping_pkg)
+find_package(ament_cmake REQUIRED)
+find_package(rclcpp REQUIRED)
+ament_package()
